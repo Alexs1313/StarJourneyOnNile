@@ -6,6 +6,7 @@ import {
   TouchableOpacity,
   StyleSheet,
   Share,
+  Platform,
 } from 'react-native';
 import { STARJOURNEY_FACTS } from '../Starjourneyonnileconsts/starjourneyonnilefacts';
 import Starjourneyonnilecustomhead from '../Starjourneyonnilecmpnts/Starjourneyonnilecustomhead';
@@ -64,6 +65,18 @@ const Starjourneyonnilefacts = () => {
           />
         </View>
       </View>
+      {Platform.OS === 'android' && (
+        <Image
+          source={require('../../assets/images/andrGrape.png')}
+          style={{
+            width: 250,
+            height: 250,
+            transform: [{ rotate: '12deg' }],
+            bottom: 60,
+            alignSelf: 'flex-end',
+          }}
+        />
+      )}
     </Starjourneyonnilecustomlayout>
   );
 };

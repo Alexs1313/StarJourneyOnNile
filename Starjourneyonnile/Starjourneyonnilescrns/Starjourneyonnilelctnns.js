@@ -325,7 +325,7 @@ const stylesStarJourney = StyleSheet.create({
 
   tileOpenStarJourney: {
     width: 83,
-    height: 20,
+    height: 23,
     justifyContent: 'center',
     alignItems: 'center',
   },

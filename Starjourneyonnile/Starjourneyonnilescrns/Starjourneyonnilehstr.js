@@ -10,6 +10,7 @@ import {
   TouchableOpacity,
   StyleSheet,
   Share,
+  Platform,
 } from 'react-native';
 
 export const Starjourneyonnilehstry = () => {
@@ -65,6 +66,18 @@ export const Starjourneyonnilehstry = () => {
           />
         </View>
       </View>
+      {Platform.OS === 'android' && (
+        <Image
+          source={require('../../assets/images/andrCherry.png')}
+          style={{
+            width: 250,
+            height: 250,
+            transform: [{ rotate: '12deg' }],
+            bottom: 60,
+            alignSelf: 'flex-end',
+          }}
+        />
+      )}
     </Starjourneyonnilecustomlayout>
   );
 };

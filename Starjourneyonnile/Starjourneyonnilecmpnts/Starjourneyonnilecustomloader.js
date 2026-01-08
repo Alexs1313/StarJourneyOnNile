@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { WebView } from 'react-native-webview';
 import Starjourneyonnilecustomlayout from './Starjourneyonnilecustomlayout';
 import { useNavigation } from '@react-navigation/native';
-import { Image, View } from 'react-native';
+import { Image, Platform, View } from 'react-native';
 
 const customLoader = `
    <html>
@@ -80,9 +80,16 @@ const Starjourneyonnilecustomloader = () => {
         <View
           style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}
         >
-          <Image
-            source={require('../../assets/images/nilejourneyapplogo.png')}
-          />
+          {Platform.OS === 'ios' ? (
+            <Image
+              source={require('../../assets/images/nilejourneyapplogo.png')}
+            />
+          ) : (
+            <Image
+              source={require('../../assets/images/andricon.png')}
+              style={{ width: 250, height: 250, borderRadius: 14 }}
+            />
+          )}
         </View>
       ) : (
         <WebView

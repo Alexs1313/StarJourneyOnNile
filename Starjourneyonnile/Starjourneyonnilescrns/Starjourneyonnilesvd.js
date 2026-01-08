@@ -10,6 +10,7 @@ import {
   TouchableOpacity,
   StyleSheet,
   Share,
+  Platform,
 } from 'react-native';
 import Starjourneyonnilecustomhead from '../Starjourneyonnilecmpnts/Starjourneyonnilecustomhead';
 import Starjourneyonnilecustomlayout from '../Starjourneyonnilecmpnts/Starjourneyonnilecustomlayout';
@@ -158,6 +159,20 @@ const Starjourneyonnilesaved = () => {
           </View>
         ))}
       </View>
+      {Platform.OS === 'android' && (
+        <View style={{ flex: 1, justifyContent: 'flex-end' }}>
+          <Image
+            source={require('../../assets/images/andrCherry.png')}
+            style={{
+              width: 250,
+              height: 250,
+              transform: [{ rotate: '12deg' }],
+              bottom: 60,
+              alignSelf: 'flex-end',
+            }}
+          />
+        </View>
+      )}
     </Starjourneyonnilecustomlayout>
   );
 };

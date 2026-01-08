@@ -24,11 +24,12 @@ const styles = StyleSheet.create({
     fontFamily: 'Inika-Bold',
   },
   getStartedBtn: {
-    width: 139,
+    width: 145,
     alignSelf: 'center',
-    height: 34,
+    paddingVertical: 3,
     borderRadius: 1,
     marginTop: 20,
+    minHeight: 34,
     justifyContent: 'center',
   },
   starjourneygradient: {
